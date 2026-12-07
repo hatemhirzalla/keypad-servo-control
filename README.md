@@ -1,19 +1,23 @@
 # Keypad-Controlled Servo Motor
 
-Embedded Systems project developed using a PIC16F877A microcontroller and Assembly language.
+This project was developed for an Embedded Systems course using a PIC16F877A microcontroller programmed in Assembly language.
 
-The system uses keypad input to control servo motor positioning, with a seven-segment display showing the target angle.
+The system reads input from a 4×4 keypad and rotates a servo motor to predefined angles. A four-digit seven-segment display provides real-time feedback of the selected angle.
 
-### Tools
+## Tools
 - PIC16F877A
-- Assembly language
+- Assembly Language
 - MPLAB
 - Proteus
 
-### Project Files
-- `TripleA.asm` — Main Assembly program
-- `servo_lookup.inc` — Servo lookup table
-- `servo_lookup_table_gen.py` — Python script for generating the lookup table
-- `ServoMotor.pdsprj` — Proteus circuit project
+## Repository Contents
+- `TripleA.asm` – Main Assembly source code
+- `servo_lookup.inc` – Servo lookup table
+- `servo_lookup_table_gen.py` – Python script used to generate the lookup table
+- `ServoMotor.pdsprj` – Proteus simulation project
 
-Developed as a team of three.
+## Circuit
+
+![Proteus Circuit](circuit.png)
+
+Developed as part of an Embedded Systems course in a team of three.
